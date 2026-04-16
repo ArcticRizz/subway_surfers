@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3-Lane Dodge</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="hud" aria-label="Game status">
+      <div class="score-card">
+        <span class="label">Score</span>
+        <span id="score" class="value">0</span>
+      </div>
+      <div class="score-card score-card-accent">
+        <span class="label">Best</span>
+        <span id="highScore" class="value">0</span>
+      </div>
+    </section>
+
+    <section class="game-shell">
+      <canvas
+        id="gameCanvas"
+        width="420"
+        height="700"
+        aria-label="Three lane dodge game"
+      ></canvas>
+
+      <div id="startScreen" class="overlay">
+        <div class="panel">
+          <span class="eyebrow">Arcade Run</span>
+          <h1>3-Lane Dodge</h1>
+          <p>Use the up and down arrow keys to switch lanes and avoid obstacles.</p>
+          <button id="startButton" type="button">Start Game</button>
+        </div>
+      </div>
+
+      <div id="gameOverScreen" class="overlay hidden">
+        <div class="panel">
+          <span class="eyebrow danger">Run Ended</span>
+          <h2>Game Over</h2>
+          <p>Your score: <strong id="finalScore">0</strong></p>
+          <button id="restartButton" type="button">Restart</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+</html>
